@@ -2,7 +2,8 @@
 
 **Document ID:** `AoLOS-v2-LR-K0-001`  
 **Record date:** 19 December 2026  
-**Standing:** Consolidated stewardship lineage record — draft for steward review  
+**Stewardship disposition:** Accepted as the current consolidated K0 lineage and provenance record; no revision to canonical K0 follows from this acceptance  
+**Standing:** Consolidated stewardship lineage record — reviewed and accepted by the steward on 19 December 2026  
 **Authority:** Historical and stewardship provenance record; not itself a canonical K0 constraint, invocation, publication or independent verification certificate  
 **Component:** `K0_v43`  
 **Retained manuscript designation:** `MD_v1_43`  
@@ -13,7 +14,7 @@
 
 ## 1. Purpose, scope and temporal standing
 
-This document consolidates the preserved K0 lineage account through r6, the recovery and presentation decisions recorded during the December r7 restoration, and the subsequent r7→r8 public-use control revision. It replaces three separate accounts as a *reading and provenance surface*; it does not overwrite the historical source records, retroactively alter their conclusions or confer canonical standing on this report. Historical assertions such as “r6 is current” or “no canonical r7 exists” remain valid only **as statements about the state inspected on 7 September 2026**. They are not statements about the adopted K0 state of 19 December 2026. A separate `r7-draft` from August 2026 must likewise not be conflated with the canonical restored r7 accepted in December.
+This document consolidates the preserved K0 lineage account through r6, the recovery and presentation decisions recorded during the December r7 restoration, and the subsequent r7→r8 public-use control revision. The consolidated report was reviewed and accepted by the steward on 19 December 2026. Its acceptance establishes its standing as the current stewardship lineage account, not as the K0 constraint or an independent certificate of integrity or concordance. It replaces three separate accounts as a *reading and provenance surface*; it does not overwrite the historical source records, retroactively alter their conclusions or confer canonical standing on this report. Historical assertions such as “r6 is current” or “no canonical r7 exists” remain valid only **as statements about the state inspected on 7 September 2026**. They are not statements about the adopted K0 state of 19 December 2026. A separate `r7-draft` from August 2026 must likewise not be conflated with the canonical restored r7 accepted in December.
 
 The present K0 identity has two levels. `K0_v43` remains the component identifier and `MD_v1_43` remains the inherited manuscript/lineage designation. The content of the recovered, numbered r7 manuscript is not byte-identical to the raw historical `MD_v1_43` or the r6 body. It is the same designated philosophical component after a steward-authorised restoration and presentation revision. From r7 to r8 the full decoded constraint body remains unchanged; only the declared public-use control surfaces change. These distinctions prevent a stable name from being mistaken for unchanging textual content across all revisions.
 
@@ -242,6 +243,7 @@ K0 is an expression within the lineage of AoL, not AoL in its entirety. Attribut
 | 9 December 2026 | Restoration investigation and candidate | Missing chapters/parts identified; Chapters 9, 11, 41 recovered; numbered 42-chapter candidate produced. |
 | 9 December 2026 | Canonical restored r7 subsequently designated | 42 chapters, 349 movements; schema v3 and public analytic reference role. |
 | 19 December 2026 | Public-use r8 accepted by stewardship | Schema v4; same body; no model hash preflight; external whole-file identity and simplified declaration. |
+| 19 December 2026 | Consolidated K0 lineage report reviewed and accepted | Establishes the report as the current stewardship provenance account; does not establish public repository publication or change K0. |
 | After acceptance — not yet established in these sources | Public upload of `constraints/K0_r8.yaml` and `SHA256SUMS.txt` | Must be separately evidenced; no commit/tag or publication completion inferred. |
 
 ## 14. Source and provenance register
